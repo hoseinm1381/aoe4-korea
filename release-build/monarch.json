@@ -1,7 +1,7 @@
 {
   "version": "0.9.8",
   "date": "2026-12-24",
-  "changes": "Preload the Dominion Monarch for this civilization and use its matching squad instead of the English fallback.",
+  "changes": "Preload the Dominion Monarch for this civilization and use its matching squad instead of the English fallback. Refresh the catalog flag to match the in-game artwork.",
   "base": {
     "name": "korea-0.9.7.zip",
     "version": "0.9.7",
@@ -15,5 +15,6 @@
   "members": {
     "scar/garrison/korea/dispatcher.scar": "c74fe5d12c95cf5248e3d6f68e15b99ab0463947c651c1aff6303f5c050a928a",
     "garrison/civilizations.json": "079fafd7f34a8a7acfbff11f53f27463d2aed5025d93eb5cd26a5d668bece19c"
-  }
+  },
+  "cover_sha256": "aff47d3974562705790868af3263377b6aa1fcb52369645bc45dd74c1bfcae97"
 }
