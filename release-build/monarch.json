@@ -1,0 +1,19 @@
+{
+  "version": "0.9.8",
+  "date": "2026-12-24",
+  "changes": "Preload the Dominion Monarch for this civilization and use its matching squad instead of the English fallback.",
+  "base": {
+    "name": "korea-0.9.7.zip",
+    "version": "0.9.7",
+    "zip": "e43ae1903b2b6067cf4754e18c1e15f268136bdd0f724de51651c5043d2aa18d",
+    "sga": "204f7354c6c287c02f834b447ac76ff1568c780ccb6b9c4a886cb898c813da89"
+  },
+  "dispatcher": {
+    "member": "scar/garrison/korea/dispatcher.scar",
+    "sha256": "879b62357f7753757cb61e35856ce7418081a402b2763442ca4c93a2d77cf584"
+  },
+  "members": {
+    "scar/garrison/korea/dispatcher.scar": "c74fe5d12c95cf5248e3d6f68e15b99ab0463947c651c1aff6303f5c050a928a",
+    "garrison/civilizations.json": "079fafd7f34a8a7acfbff11f53f27463d2aed5025d93eb5cd26a5d668bece19c"
+  }
+}

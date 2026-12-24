@@ -166,10 +166,10 @@ def assemble(tool, base, work):
     return manifest, result
 
 
-def package(base, path, manifest, archive):
+def package(base, path, manifest, archive, *, release=RECIPE):
     details = manifest["details"]
-    version = RECIPE["version"]
-    details.update(version=version, updated=RECIPE["date"], changelog=RECIPE["changes"])
+    version = release["version"]
+    details.update(version=version, updated=release["date"], changelog=release["changes"])
     prefix = RECIPE["id"] + "/"
     with zipfile.ZipFile(base) as src, zipfile.ZipFile(path, "x") as dst:
         for name in sorted(src.namelist()):
