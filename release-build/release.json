@@ -1,0 +1,39 @@
+{
+  "id": "korea",
+  "mod_key": "korea",
+  "version": "0.9.6",
+  "date": "2026-12-24",
+  "owner": "748d61b94d3e4cf3a506a9ac1f992d1d",
+  "base": {
+    "name": "korea-0.9.5.zip",
+    "version": "0.9.5",
+    "tag": "korea-v0.9.5",
+    "zip": "6182d6e1140fb5d13c90e29899054aff30dbaa28e36ec604e03f191d2c1a3d53",
+    "sga": "9b1cbcf6b94886cb50f8151f48ea2a7b7e463e56ebab128d353053e9f59bc648"
+  },
+  "simulation": "scar/korea/garrison_civ_ai.scar",
+  "members": {
+    "scar/korea/garrison_civ_ai.scar": "ccaca46fd3845cf58a690bed785087405b560635773c662dfcd20c1b2313f146",
+    "ui/icons/garrison/korea/presentation/flag_list_small.rrtex": "b31b734318acecf31d9d6239467add385bd95a013fb9e5abda662584811cf5fa",
+    "ui/icons/garrison/korea/presentation_060/flag_list_small.rrtex": "2acfaca4ecaacf2cb2313fa27475f3b1867ce01064ea57ef9adbea16456c8c19",
+    "ui/images/garrison/korea/presentation/flag_background.rrtex": "1ca9fa3dacae56375ed4043f3cb586d28b5f4f2e09ee9dcc16a50c1706c5fb15",
+    "ui/images/garrison/korea/presentation/flag_fade.rrtex": "3b1db9bccb31f6b15038e763fe8bdc003361c25903fd431c2a4329132ef7528c",
+    "ui/images/garrison/korea/presentation/flag_list.rrtex": "0ef6f1c8ae100f3c726e571901ff18c3af21250356758e380b96bd5135d652e1",
+    "ui/images/garrison/korea/presentation/flag_list_small.rrtex": "104bd6d63c563c4ca79063ee21718ccddc40b7111a18335f8fed9667946aabf1",
+    "ui/images/garrison/korea/presentation/flag_loading.rrtex": "231c824791b591bb15eab5c2245dd51369a6916867c8582e1cea7fd49c3e0d3f",
+    "ui/images/garrison/korea/presentation/flag_mastery.rrtex": "9500d058df61b8ae6783b9d8adbf8208b7408bdfdf195a08798fae7598d690b2",
+    "ui/images/garrison/korea/presentation/flag_pattern.rrtex": "7fb420c16190346521c638fb76a39db0f6e4ac018c15e4a7945d7ae755fe232c",
+    "ui/images/garrison/korea/presentation/flag_secondary.rrtex": "1220dbb9496e416ab10aa7453dc07bab71489f4d635034b74164c0643bb5a0fb",
+    "ui/images/garrison/korea/presentation/flag_secondary_small.rrtex": "6faf7c9d41040caf40a122826eeadea340e8ed4fb2fe53875344b76d4b9b1b01",
+    "ui/images/garrison/korea/presentation_011/flag_fade.rrtex": "40987108bb8026be5d87c7e068dde0b60bf387c294858c983b77fb0c80556700",
+    "ui/images/garrison/korea/presentation_011/flag_list.rrtex": "bb7056c48155b02b60cd07c0b00437d7a6fdfa48b539840b54621e2b42df77b5",
+    "ui/images/garrison/korea/presentation_011/flag_list_small.rrtex": "324db4307d3d2cc60ed5f408c0203f59d86c67979dd0e26e728b233b3c2cf7a7",
+    "ui/images/garrison/korea/presentation_011/flag_loading.rrtex": "11526feb2ffe665ebd40a6936d9b42293e7a70d9eac081424dadb6b572972ff2",
+    "ui/images/garrison/korea/presentation_011/flag_mastery.rrtex": "8b2d3fc2af8e0c0dc7a7f7c2aa5d2bf622d6615e8ad07e31dc141039c03b2ee7",
+    "ui/images/garrison/korea/presentation_011/flag_pattern.rrtex": "c38b18ef49ab1262b0b3e42d3d6a568cdd54b20957f1dc87389198aa1df36619",
+    "ui/images/garrison/korea/presentation_011/flag_secondary.rrtex": "16abdb9dee72f44afca4ae13e8401a7720c671ada889d7d4bd7b2af55dd94ee1",
+    "ui/images/garrison/korea/presentation_011/flag_secondary_small.rrtex": "062281fc17e7d68050d5635b21d5427780bb9876f55bca5e0745b682f42aa541",
+    "ui/images/garrison/korea/presentation_060/flag_background.rrtex": "0160f871ff2eeb5a75565f599fb772b122d8ba06ef043e3e8a993d1bb3327802"
+  },
+  "changes": "Uses world positions for AI construction and stable unit order for AI choices. Updates lobby flags, the loading screen, player card, HUD and mastery banner. Keeps the original tile."
+}
