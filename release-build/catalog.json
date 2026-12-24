@@ -1,0 +1,12 @@
+{
+  "version": "0.9.9",
+  "date": "2026-12-24",
+  "changes": "Refresh the catalog flag to match the in-game artwork. Keep the existing Dominion fix and gameplay unchanged.",
+  "base": {
+    "name": "korea-0.9.8.zip",
+    "version": "0.9.8",
+    "zip": "cb51c33889a15f340fb2f59497f4ba34fc66c832bfaf8147412a3443c703b373",
+    "sga": "e6d293a75f558aeb836c2589a8e369b8365b2900dde20e81059ed1acce918097"
+  },
+  "cover_sha256": "aff47d3974562705790868af3263377b6aa1fcb52369645bc45dd74c1bfcae97"
+}
