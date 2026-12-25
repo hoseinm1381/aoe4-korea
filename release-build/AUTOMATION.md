@@ -1,5 +1,10 @@
 # Automatic Garrison releases
 
+Koreans 0.9.10 uses the [manual Crucible packaging path](CRUCIBLE.md).
+The automation below covers catalog and Dominion updates. For the next
+release, advance the selected recipe beyond 0.9.10 and use the ZIP and
+SGA hashes from the latest selected release to preserve Crucible support.
+
 The workflow on `main` runs when the release recipe, catalog flag, publisher
 or workflow changes. It can also be started manually. The publisher chooses
 the higher numeric version from `monarch.json` and `catalog.json`. Use a new

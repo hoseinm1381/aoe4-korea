@@ -196,6 +196,10 @@ def package(base, path, manifest, archive, *, release=RECIPE):
                 text = re.sub(r"\d+\.\d+\.\d+", version, text, count=1) if re.search(
                     r"\d+\.\d+\.\d+", text.splitlines()[0]) else text
                 text = re.sub(r"[\w-]+-Garrison-\d+\.\d+\.\d+\.zip", path.name, text)
+                if "min_garrison" in release:
+                    text = re.sub(r"Import korea-\d+\.\d+\.\d+\.zip in Garrison \d+\.\d+\.\d+ or newer\.",
+                                  f"Import {path.name} in Garrison {release['min_garrison']} or newer.", text)
+                    text = text.replace("\n\n", "\n\n" + release["changes"] + "\n\n", 1)
                 dst.writestr(info, text.encode())
             else:
                 dst.writestr(info, src.read(name))

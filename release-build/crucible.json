@@ -1,0 +1,14 @@
+{
+  "version": "0.9.10",
+  "date": "2026-12-25",
+  "min_garrison": "0.2.8",
+  "changes": "Adds a Korean army for solo The Crucible, fixes heavy infantry and scout role lookups, and fades the loading flag above the map title. Requires Garrison 0.2.8 or later. Tested through the first boon and villager training on Contested Coastline.",
+  "base": {
+    "name": "korea-0.9.9.zip",
+    "version": "0.9.9",
+    "zip": "a8fae59a9636cd66c6707735b04cea36881e2817f9b33101aa1ba34e15380084",
+    "sga": "e6d293a75f558aeb836c2589a8e369b8365b2900dde20e81059ed1acce918097"
+  },
+  "cover_sha256": "aff47d3974562705790868af3263377b6aa1fcb52369645bc45dd74c1bfcae97",
+  "sga": "b24713ce91855669ec82d8cc021d7fe01f1347d1fedde13624b37512c6b7c3e2"
+}
