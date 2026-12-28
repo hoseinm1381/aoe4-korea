@@ -1,13 +1,13 @@
 {
   "mods": {
     "korea": {
-      "sha256": "475e03358d2fe1cad6befc5621987d0e2c72b4173205baf5d657e636795e14a8",
+      "sha256": "4f879928e2aef03273eb24b6c6a409997f94a9b7ff45baf2e40a34ed6b4b1951",
       "tags": [
         "civilization",
         "korea",
         "east-asia"
       ],
-      "version": "0.9.10"
+      "version": "0.9.11"
     }
   },
   "schema": "garrison.publisher/v1"
